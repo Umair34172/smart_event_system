@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "214853879304",
+    "project_id": "smarteventsystem-cac40",
+    "storage_bucket": "smarteventsystem-cac40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:214853879304:android:a58058664e99101b4133bd",
+        "android_client_info": {
+          "package_name": "com.umair.smart_event_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJUasYYq6uqlzulBx6KcH-GCLFpmvnDfU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
