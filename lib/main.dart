@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 // ================= USER MODELS =================
-import 'models/ certificate_model.dart';
+import 'models/certificate_model.dart';
 import 'models/event_model.dart';
 
 // ================= AUTH =================

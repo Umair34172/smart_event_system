@@ -7,7 +7,7 @@ import 'package:pdf/widgets.dart' as pw;
 import 'package:printing/printing.dart';
 import 'package:share_plus/share_plus.dart';
 
-import '../models/ certificate_model.dart';
+import '../models/certificate_model.dart';
 
 class PdfService {
   Future<File> generateCertificatePdf(

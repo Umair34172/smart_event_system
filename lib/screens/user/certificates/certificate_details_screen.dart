@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../../../models/ certificate_model.dart';
+import '../../../models/certificate_model.dart';
 import '../../../utils/app_colors.dart';
 
 class CertificateDetailsScreen extends StatefulWidget {

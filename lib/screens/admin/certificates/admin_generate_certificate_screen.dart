@@ -3,7 +3,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 
 import '../../../models/attendance_model.dart';
-import '../../../models/ certificate_model.dart';
+import '../../../models/certificate_model.dart';
 import '../../../services/attendance_service.dart';
 import '../../../services/certificate_service.dart';
 import '../../../utils/app_colors.dart';

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:qr_flutter/qr_flutter.dart';
-import '../../../models/ certificate_model.dart';
+import '../../../models/certificate_model.dart';
 import '../../../services/certificate_html_service.dart'; // ✅ NEW IMPORT
 import '../../../utils/app_colors.dart';
 

@@ -20,6 +20,27 @@ class EventService {
     });
   }
 
+  // ================= GET PUBLISHED EVENTS =================
+
+  Stream<List<EventModel>> getPublishedEvents() {
+    return _firestore
+        .collection('events')
+        .orderBy('date', descending: true)
+        .snapshots()
+        .map((snapshot) {
+      final events = snapshot.docs.map((doc) {
+        return EventModel.fromMap(doc.id, doc.data());
+      }).toList();
+
+      // Draft events are hidden from normal users.
+      // Older events without a status field remain visible
+      // because EventModel treats them as published.
+      return events
+          .where((event) => event.status == 'published')
+          .toList();
+    });
+  }
+
   // ================= SEARCH EVENTS =================
 
   Stream<List<EventModel>> searchEvents(String query) {
@@ -41,7 +62,7 @@ class EventService {
 
   // ==================== ADD THIS METHOD ====================
 
-  //  GET REGISTERED EVENTS (For Profile Screen Statistics)
+  //  GET REGISTERED EVENTS (For Profile Screen Statistics)d
   Stream<QuerySnapshot> getRegisteredEvents(String uid) {
     return _firestore
         .collection("registrations")

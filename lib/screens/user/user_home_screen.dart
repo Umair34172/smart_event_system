@@ -88,7 +88,7 @@ class _EventsScreenState extends State<_EventsScreen> {
           const SizedBox(height: 20),
           Expanded(
             child: StreamBuilder<List<EventModel>>(
-              stream: _eventService.getEvents(),
+              stream: _eventService.getPublishedEvents(),
               builder: (context, snapshot) {
                 if (snapshot.connectionState == ConnectionState.waiting) {
                   return const Center(child: CircularProgressIndicator());
@@ -738,7 +738,7 @@ class _UserHomeScreenState extends State<UserHomeScreen> {
           const SizedBox(height: 16),
 
           StreamBuilder<List<EventModel>>(
-            stream: _eventService.getEvents(),
+            stream: _eventService.getPublishedEvents(),
             builder: (context, snapshot) {
               if (snapshot.connectionState == ConnectionState.waiting) {
                 return const SizedBox(

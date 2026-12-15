@@ -6,7 +6,7 @@ import 'package:open_filex/open_filex.dart';
 import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
 // import 'package:flutter_html_to_pdf/flutter_html_to_pdf.dart';
-import '../models/ certificate_model.dart';
+import '../models/certificate_model.dart';
 
 class CertificateHtmlService {
 

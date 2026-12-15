@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
 
-import '../../../models/ certificate_model.dart';
+import '../../../models/certificate_model.dart';
 import '../../../services/certificate_service.dart';
 import '../../../utils/app_colors.dart';
 
